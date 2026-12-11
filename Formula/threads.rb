@@ -10,23 +10,23 @@ class Threads < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rchowell/Threads/releases/download/v0.1.0/th-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "66bf9bf39f2cdf49478476364f6e673270537e7881ebe3c1e5a3c638f24b8635"
+      url "https://github.com/rchowell/Threads/releases/download/v0.1.1/th-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "2fe46f440f7f11fc6881952e675e17fb59ba8672f6c32b568e4ae57f6899bce7"
     end
     on_intel do
-      url "https://github.com/rchowell/Threads/releases/download/v0.1.0/th-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5de0bcb7e96a7e737bebefcdf759194d54957f91bb8e7f0155d8f81922961960"
+      url "https://github.com/rchowell/Threads/releases/download/v0.1.1/th-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8a321685aaebbc93a3b2807809fc8065c4d5079d89969c4fe6ddcd135a2c07a6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rchowell/Threads/releases/download/v0.1.0/th-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "104d120f9f5a9fd63c8c614b3e1336284c72568be75026b0088fddcdc67bf384"
+      url "https://github.com/rchowell/Threads/releases/download/v0.1.1/th-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3c97cf3d6aa11ba08751493da06bed53f46c662f7e8d22ee1a67aa63f79114c3"
     end
     on_intel do
-      url "https://github.com/rchowell/Threads/releases/download/v0.1.0/th-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c8e90a48e0877da0b6886a4f53419f93f217d07f81565718dd56d0313aaac884"
+      url "https://github.com/rchowell/Threads/releases/download/v0.1.1/th-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5381628bfbba442d851f83edc33e7c1232e71f000bb7a6fcc4d33a63a92418ea"
     end
   end
 
